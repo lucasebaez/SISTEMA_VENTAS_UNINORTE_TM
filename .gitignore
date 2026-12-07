@@ -1,0 +1,23 @@
+
+# Dependencias de Composer
+/vendor/
+composer.phar
+
+# Archivos temporales
+*.log
+*.tmp
+*.cache
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Configuraciones locales y secretos
+.env
+.env.*
+!.env.example
+
+# Copias de seguridad
+*.bak
+*.old
