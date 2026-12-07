@@ -70,6 +70,6 @@ switch ($_GET["op"]) {
 
         session_destroy();
 
-        header("Location: ../view/Login/index.php");
+        header("Location: /view/login/index.php");
         exit();
 }

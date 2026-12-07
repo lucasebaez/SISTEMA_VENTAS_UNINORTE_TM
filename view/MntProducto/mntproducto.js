@@ -12,7 +12,9 @@ $(document).ready(function () {
 
     // Inicializar DataTable
     tabla = $("#producto_data").DataTable({
-
+ scrollX: true,
+    responsive: false,
+    autoWidth: false,
         processing: true,
         serverSide: false,
 

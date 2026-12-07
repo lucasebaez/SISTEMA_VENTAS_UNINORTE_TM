@@ -102,6 +102,7 @@ header("Expires: Sat, 01 Jan 2000 00:00:00 GMT");
           Ingresar
         </button>
         <div id="login_mensaje" class="mg-t-20"></div>
+      </form>
     </div><!-- login-wrapper -->
 
 
