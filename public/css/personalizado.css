@@ -63,14 +63,18 @@
         font-size: 12px;
     }
 }
-html,
+
 body.login-page {
     width: 100%;
-    min-height: 100%;
+    min-height: 100vh;
     margin: 0;
     background-color: #1E293B !important;
+    overflow-x: hidden;
 }
 
+body.login-page .login-footer {
+    background-color: #1E293B;
+}
 body.login-page {
     min-height: 100vh;
     overflow-x: hidden;
